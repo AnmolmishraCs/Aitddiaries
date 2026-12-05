@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#14151F" />
+    <title>Map &amp; collision preview</title>
+    <link rel="stylesheet" href="/src/styles/base.css" />
+  </head>
+  <body>
+    <main class="page preview">
+      <p><a href="/" data-copy="preview.back"></a></p>
+      <h1 data-copy="preview.title"></h1>
+      <p class="lead" data-copy="preview.intro"></p>
+
+      <fieldset class="toggles">
+        <label
+          ><input type="checkbox" id="toggle-solid" checked />
+          <span data-copy="preview.show_solid"></span
+        ></label>
+        <label
+          ><input type="checkbox" id="toggle-triggers" checked />
+          <span data-copy="preview.show_triggers"></span
+        ></label>
+        <label
+          ><input type="checkbox" id="toggle-interactables" checked />
+          <span data-copy="preview.show_interactables"></span
+        ></label>
+        <label
+          ><input type="checkbox" id="toggle-zones" /> <span data-copy="preview.show_zones"></span
+        ></label>
+      </fieldset>
+
+      <ul class="legend">
+        <li>
+          <span class="swatch swatch-walkable"></span><span data-copy="preview.walkable"></span>
+        </li>
+        <li><span class="swatch swatch-solid"></span><span data-copy="preview.solid"></span></li>
+        <li>
+          <span class="swatch swatch-trigger"></span><span data-copy="preview.trigger"></span>
+        </li>
+        <li>
+          <span class="swatch swatch-interactable"></span
+          ><span data-copy="preview.interactable"></span>
+        </li>
+        <li><span class="swatch swatch-spawn"></span><span data-copy="preview.spawn"></span></li>
+      </ul>
+
+      <div class="canvas-wrap">
+        <canvas id="map-canvas" role="img" aria-label="Campus map with collision overlay"></canvas>
+      </div>
+      <p id="summary" class="status" role="status"></p>
+
+      <h2>Zones &amp; interactables</h2>
+      <ul id="zone-list" class="plain-list"></ul>
+
+      <h2 data-copy="preview.assets_title"></h2>
+      <p data-copy="preview.assets_empty"></p>
+    </main>
+    <script type="module" src="/src/preview.ts"></script>
+  </body>
+</html>

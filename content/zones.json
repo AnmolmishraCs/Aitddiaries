@@ -1,0 +1,37 @@
+[
+  {
+    "id": "spawn_south",
+    "name": "South Entrance",
+    "type": "open",
+    "description": "Where new players land, near the south canteen."
+  },
+  { "id": "ambedkar_hostel", "name": "Ambedkar Hostel", "type": "building" },
+  { "id": "canteen_south", "name": "South Canteen", "type": "building" },
+  {
+    "id": "gate_guard_post",
+    "name": "Gate & Guard Post",
+    "type": "open",
+    "description": "Guard, big map and the way into campus."
+  },
+  {
+    "id": "cycle_stand",
+    "name": "Cycle Stand",
+    "type": "open",
+    "description": "Parked cycles. Hop on for a speed boost."
+  },
+  { "id": "hostel_north", "name": "Hostel", "type": "building" },
+  { "id": "canteen_north", "name": "North Canteen", "type": "building" },
+  { "id": "gaargi", "name": "Gaargi", "type": "building" },
+  { "id": "biotech_chem", "name": "Biotech & Chemical Building", "type": "building" },
+  { "id": "cse_new", "name": "CSE (New Building)", "type": "building" },
+  { "id": "admin_block", "name": "Administration Block", "type": "building" },
+  { "id": "ground", "name": "Ground", "type": "open", "description": "The big grass ground." },
+  { "id": "stage", "name": "Stage", "type": "open" },
+  {
+    "id": "hbtu_road",
+    "name": "HBTU Road",
+    "type": "road",
+    "description": "Not for you. The HBTU guards will say so."
+  },
+  { "id": "officials_residence", "name": "Officials' Residence", "type": "restricted" }
+]

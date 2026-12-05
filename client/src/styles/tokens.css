@@ -1,0 +1,34 @@
+/* Design tokens from specs/ui-design.md */
+:root {
+  --ink: #14151f;
+  --panel: #1f2133;
+  --panel-raised: #2b2e47;
+  --border: #3c4066;
+  --text: #f4f1e8;
+  --muted: #a9adc6;
+  --accent: #ff4500;
+  --accent-press: #cc3700;
+  --event: #4fa3ff;
+  --tip: #ffd23f;
+  --egg: #b07cff;
+  --ok: #5bd96b;
+  --danger: #ff5c7a;
+  --restricted: #6b6f85;
+  --walkable: #5fb83f;
+  --solid: #b23a52;
+  --radius: 12px;
+  --font-body: 'Atkinson Hyperlegible', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --ink: #000;
+    --panel: #000;
+    --panel-raised: #000;
+    --border: #fff;
+    --text: #fff;
+    --muted: #fff;
+    --accent: #ffff00;
+    --accent-press: #ffff00;
+  }
+}

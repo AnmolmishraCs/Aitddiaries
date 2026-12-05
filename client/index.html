@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#14151F" />
+    <title>AITD Diaries</title>
+    <link rel="stylesheet" href="/src/styles/base.css" />
+  </head>
+  <body>
+    <main class="page home">
+      <h1 data-copy="home.title"></h1>
+      <p class="lead" data-copy="home.tagline"></p>
+      <div class="actions">
+        <button
+          id="play-btn"
+          class="btn btn-primary"
+          type="button"
+          disabled
+          data-copy="home.play"
+        ></button>
+        <button id="fullscreen-btn" class="btn" type="button" data-copy="home.fullscreen"></button>
+        <a class="btn" href="/assets.html" data-copy="home.preview"></a>
+      </div>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <p class="hint" data-copy="home.ios_hint"></p>
+    </main>
+    <script type="module" src="/src/home.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+[
+  {
+    "id": "gate_guard",
+    "name": "Gate Guard",
+    "kind": "agent",
+    "zoneId": "gate_guard_post",
+    "sprite": "guard",
+    "agent": {
+      "persona": "gate_guard",
+      "tools": [
+        "search_college_info",
+        "get_zone_info",
+        "get_active_events",
+        "get_directions",
+        "suggest_missing_info"
+      ]
+    }
+  },
+  {
+    "id": "hbtu_guards",
+    "name": "HBTU Guards",
+    "kind": "scripted",
+    "zoneId": "hbtu_road",
+    "sprite": "guard_hbtu",
+    "lines": [
+      "Oye! Not this way. Go touch grass. The campus kind.",
+      "This road is not in your quest log, buddy.",
+      "Nope. Nothing to see here. Turn around, main character."
+    ]
+  }
+]
